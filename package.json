@@ -5,7 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "test": "node --test",
-    "demo": "node demo/run.js",
-    "present": "node demo/run.js --pause"
+    "demo": "node demo/run.js --color",
+    "present": "node demo/run.js --color --pause"
   }
 }
