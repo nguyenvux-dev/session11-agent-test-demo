@@ -2,5 +2,10 @@
   "name": "demo-dat-phong",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test" }
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/run.js",
+    "present": "node demo/run.js --pause"
+  }
 }
